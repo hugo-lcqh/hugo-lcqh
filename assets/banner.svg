@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Hugo — Supply Chain and Logistics Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#16204a"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <style>
+      .t{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+      .flow{stroke-dasharray:6 10;animation:d 2.2s linear infinite}
+      @keyframes d{to{stroke-dashoffset:-32}}
+      .pulse{animation:p 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes p{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:0;transform:scale(2.4)}}
+    </style>
+  </defs>
+  <rect width="1200" height="280" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="14" fill="url(#grid)"/>
+  <circle cx="1010" cy="40" r="170" fill="#a78bfa" opacity=".08"/>
+  <circle cx="120" cy="300" r="150" fill="#22d3ee" opacity=".07"/>
+
+  <!-- route: nodes connected by moving dashes -->
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round">
+    <path class="flow" d="M760 200 C 820 200, 830 110, 890 110 S 960 175, 1010 150 S 1090 70, 1140 90"/>
+  </g>
+  <g fill="#0a0f1f" stroke="#22d3ee" stroke-width="2.5">
+    <circle cx="760" cy="200" r="9"/><circle cx="890" cy="110" r="9"/>
+    <circle cx="1010" cy="150" r="9"/><circle cx="1140" cy="90" r="9"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle class="pulse" cx="760" cy="200" r="9"/><circle class="pulse" cx="1140" cy="90" r="9" style="animation-delay:1.2s"/>
+  </g>
+  <g class="t" font-size="12" fill="#94a3b8" letter-spacing="1.5">
+    <text x="760" y="232" text-anchor="middle">PLAN</text><text x="890" y="142" text-anchor="middle">SOURCE</text>
+    <text x="1010" y="182" text-anchor="middle">MOVE</text><text x="1140" y="122" text-anchor="middle">DELIVER</text>
+  </g>
+
+  <!-- text -->
+  <g class="t">
+    <text x="60" y="92" font-size="13" fill="#22d3ee" letter-spacing="4" font-weight="600">HO CHI MINH CITY · VIETNAM</text>
+    <text x="60" y="154" font-size="54" fill="#f8fafc" font-weight="800">Lê Chí Quốc Hùng</text>
+    <text x="60" y="194" font-size="22" fill="#cbd5e1">Supply Chain &amp; Logistics Engineer</text>
+    <text x="60" y="226" font-size="16" fill="#94a3b8">Material planning · Inventory control · Automation with Python &amp; PowerShell</text>
+  </g>
+  <rect x="60" y="106" width="64" height="4" rx="2" fill="url(#ac)"/>
+</svg>
